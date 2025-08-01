@@ -1,0 +1,42 @@
+-----------------------------------------------------------------------------------------------------------------------------------------
+|						Funcionalidades do Editor de Texto                                        		|
+-----------------------------------------------------------------------------------------------------------------------------------------
+| Inserção de Letras, números e símbolos recebidos pelo teclado                                                           		| 
+|                                                                                                                         		|
+|															  		|
+| Tecla F1: Exibir um texto de ajuda descrevendo as funcionalidades do sistema						  		|
+|															  		|
+|															  		|
+| Tecla F2: Salvar as informações em um arquivo.									  		|
+|															  		|
+|															  		|
+| Tecla F10: Ler as informações de um arquivo texto e exibir o texto na tela para o usuário.                              		|
+|															  		|
+|															  		|
+| Tecla F12: Exibir uma tela com as informações de prontuário, nome do aluno, curso e ano de ingresso.			  		|
+|															  		|
+|															  		|
+| Tecla Esc: Sair da tela atual, podendo salvar em arquivo as alterações realizadas antes do fechamento da aplicação.	  		|
+|															  		|
+|															  		|
+| Setas: Navegação pelo texto.											          		|
+|															  		|
+|															  		|
+| Tecla Insert: Sobrescrever o texto onde o cursor estiver posicionado. 						  		|
+|															  		|
+|															  		|
+| Page Up e Page Down: Permite trocar para a página acima ou para a página abaixo, respectivamente.			  		|
+|															  		|
+|															  		|
+| Home e End: Permite posicionar o cursor no início ou fim da linha na qual ele está posicionado, respectivamente.	  		|
+|															  		|
+|															  		|
+| Tecla Delete: Apaga o conteúdo onde o cursor está posicionado.							  		|
+|															  		|
+|															  		|
+| Tecla Backspace: Remove o elemento anterior ao posicionamento do cursor.						  		|
+|															  		|
+|															  		|
+| Tecla Enter: Retorna o cursor ao início da próxima linha, com ou sem texto à sua frente.				  		|
+|															  		|
+-----------------------------------------------------------------------------------------------------------------------------------------
